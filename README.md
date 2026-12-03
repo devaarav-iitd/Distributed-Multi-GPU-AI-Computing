@@ -58,15 +58,35 @@ The workload is the Alibaba `cluster-trace-gpu-v2023` "openb" trace
    - Receipts are batched into hash-chained blocks with Merkle roots, and the
      whole chain is re-verified at the end of a run.
 
-## Run
+## Step by step
 
-```bash
-pip install -r requirements.txt
-python -m pytest -q
-python scripts/run_benchmark.py            # ~15 min: load 2.5 x 3 seeds + load 5.0
-```
+1. **Get the code and enter the folder**
+   ```bash
+   git clone https://github.com/devaarav-iitd/Distributed-Multi-GPU-AI-Computing.git
+   cd Distributed-Multi-GPU-AI-Computing
+   ```
+2. **Create a virtual environment and install dependencies** (Python 3.10+)
+   ```bash
+   python -m venv .venv
+   .venv\Scripts\activate          # Windows
+   source .venv/bin/activate        # macOS / Linux
+   pip install -r requirements.txt
+   ```
+3. **Run the tests**
+   ```bash
+   python -m pytest -q
+   ```
+4. **Run the benchmark** (no API key or GPU needed)
+   ```bash
+   python scripts/run_benchmark.py                          # load 2.5 x 3 seeds + load 5.0, ~4 min
+   python scripts/run_benchmark.py --seeds 0 --loads 2.5    # one quick run
+   ```
+5. **Read the results** in `results/benchmark.json`: `summary` has each policy
+   averaged over seeds plus `protocol_vs_baseline`; `protocol_security` has
+   fraud caught, attestation rejections and the ledger check.
 
-Results go to `results/benchmark.json`. Metrics:
+
+Metrics reported:
 - allocation latency: mean, p50 and p95 from arrival to start, plus negotiation-only latency
 - GPU utilization
 - throughput (jobs per hour)

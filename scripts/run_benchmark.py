@@ -74,7 +74,7 @@ def main(a):
                                  "crypto_ops": r["crypto_ops"]} for r in proto]
     res = ROOT / "results"
     res.mkdir(exist_ok=True)
-    (res / "benchmark.json").write_text(json.dumps(out, indent=1, default=float))
+    (res / "benchmark.json").write_text(json.dumps(out, indent=1, default=float), encoding="utf-8")
     print(json.dumps(summ, indent=1))
     print(json.dumps(out["protocol_security"], indent=1, default=str))
 

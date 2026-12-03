@@ -29,7 +29,7 @@ def rtt_matrix(seed: int = 3) -> list[list[float]]:
 
 
 def load_nodes(n: int = 150, seed: int = 11) -> list[dict]:
-    rows = list(csv.DictReader(open(DATA / "openb_node_list_gpu_node.csv")))
+    rows = list(csv.DictReader(open(DATA / "openb_node_list_gpu_node.csv", encoding="utf-8", newline="")))
     rng = random.Random(seed)
     sample = rng.sample(rows, n)
     return [{"idx": i, "name": r["sn"], "model": r["model"], "gpus": int(r["gpu"]),
@@ -38,7 +38,7 @@ def load_nodes(n: int = 150, seed: int = 11) -> list[dict]:
 
 
 def load_jobs(nodes: list[dict], target_load: float = 0.85, seed: int = 5, skip_sparse_prefix: int = 25) -> tuple[list[dict], float]:
-    rows = [r for r in csv.DictReader(open(DATA / "openb_pod_list_default.csv")) if int(r["num_gpu"]) > 0]
+    rows = [r for r in csv.DictReader(open(DATA / "openb_pod_list_default.csv", encoding="utf-8", newline="")) if int(r["num_gpu"]) > 0]
     rng = random.Random(seed)
     jobs = []
     for i, r in enumerate(sorted(rows, key=lambda r: int(r["creation_time"]))):
