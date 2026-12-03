@@ -1,0 +1,870 @@
+{
+ "config": {
+  "nodes": 150,
+  "loads": [
+   2.5,
+   5.0
+  ],
+  "seeds": [
+   0,
+   1,
+   2
+  ]
+ },
+ "runs": [
+  {
+   "policy": "baseline",
+   "jobs": 7039,
+   "nodes": 150,
+   "nodes_admitted": 150,
+   "allocation_latency_s": {
+    "mean": 363.814764945356,
+    "p50": 16.428087775638232,
+    "p95": 1572.637447160566
+   },
+   "negotiation_latency_ms": {
+    "mean": 363814.764945356,
+    "p95": 1572637.447160566
+   },
+   "gpu_utilization": 0.7273947467513284,
+   "throughput_jobs_per_h": 1530.1380390575684,
+   "jct_mean_h": 1.047827751098215,
+   "recovery": {
+    "jobs_killed": 49,
+    "jobs_recovered": 49,
+    "mean_recovery_s": 191.21609816464562
+   },
+   "security": {
+    "malicious_nodes": 8,
+    "attestation_rejected": 0,
+    "fraud_detected": 0,
+    "nodes_banned": 0,
+    "wrong_results_accepted": 186,
+    "adverts_verified": 0,
+    "adverts_rejected": 0
+   },
+   "cost": {
+    "paid_usd": 3988.6471966666754,
+    "usd_per_correct_gpu_h": 0.6178430241988753,
+    "wasted_gpu_h": 17.549447462317488,
+    "verification_overhead_pct": 0.0
+   },
+   "completed": 7039,
+   "probes": 1316772,
+   "steals": 0,
+   "horizon_h": 3.35067808859767,
+   "crypto_ops": {
+    "sign": 0,
+    "verify": 0,
+    "hash": 199
+   },
+   "load": 2.5,
+   "seed": 0,
+   "compression": 245.42171611920764,
+   "wall_s": 4.1
+  },
+  {
+   "policy": "central",
+   "jobs": 7039,
+   "nodes": 150,
+   "nodes_admitted": 150,
+   "allocation_latency_s": {
+    "mean": 416.0249317963951,
+    "p50": 130.68715897953825,
+    "p95": 1795.1162043316176
+   },
+   "negotiation_latency_ms": {
+    "mean": 416024.9317963951,
+    "p95": 1795116.2043316176
+   },
+   "gpu_utilization": 0.7425630383650502,
+   "throughput_jobs_per_h": 1498.2042044214927,
+   "jct_mean_h": 1.0484966517642815,
+   "recovery": {
+    "jobs_killed": 70,
+    "jobs_recovered": 70,
+    "mean_recovery_s": 177.1937036544265
+   },
+   "security": {
+    "malicious_nodes": 8,
+    "attestation_rejected": 0,
+    "fraud_detected": 0,
+    "nodes_banned": 0,
+    "wrong_results_accepted": 243,
+    "adverts_verified": 0,
+    "adverts_rejected": 0
+   },
+   "cost": {
+    "paid_usd": 3988.647196666674,
+    "usd_per_correct_gpu_h": 0.6112311663642304,
+    "wasted_gpu_h": 20.44974300124196,
+    "verification_overhead_pct": 0.0
+   },
+   "completed": 7039,
+   "probes": 0,
+   "steals": 0,
+   "horizon_h": 3.35067808859767,
+   "crypto_ops": {
+    "sign": 0,
+    "verify": 0,
+    "hash": 199
+   },
+   "load": 2.5,
+   "seed": 0,
+   "compression": 245.42171611920764,
+   "wall_s": 6.1
+  },
+  {
+   "policy": "protocol",
+   "jobs": 7039,
+   "nodes": 150,
+   "nodes_admitted": 147,
+   "allocation_latency_s": {
+    "mean": 194.6603145477512,
+    "p50": 10.473098548740381,
+    "p95": 862.0985403177018
+   },
+   "negotiation_latency_ms": {
+    "mean": 252.91998705963366,
+    "p95": 691.1906530546783
+   },
+   "gpu_utilization": 0.7302038247583159,
+   "throughput_jobs_per_h": 1677.2724360256552,
+   "jct_mean_h": 0.9833479020202605,
+   "recovery": {
+    "jobs_killed": 69,
+    "jobs_recovered": 69,
+    "mean_recovery_s": 263.97329179408155
+   },
+   "security": {
+    "malicious_nodes": 8,
+    "attestation_rejected": 2,
+    "fraud_detected": 59,
+    "nodes_banned": 6,
+    "wrong_results_accepted": 45,
+    "adverts_verified": 14297,
+    "adverts_rejected": 0
+   },
+   "cost": {
+    "paid_usd": 3988.647196666673,
+    "usd_per_correct_gpu_h": 0.6010383221142988,
+    "wasted_gpu_h": 64.8570998733073,
+    "verification_overhead_pct": 3.9881386752642416
+   },
+   "completed": 7039,
+   "probes": 0,
+   "steals": 3834,
+   "horizon_h": 3.35067808859767,
+   "ledger": {
+    "blocks": 71,
+    "receipts": 7098,
+    "verified": true,
+    "detail": "ok"
+   },
+   "crypto_ops": {
+    "sign": 35757,
+    "verify": 35757,
+    "hash": 1293013
+   },
+   "load": 2.5,
+   "seed": 0,
+   "compression": 245.42171611920764,
+   "wall_s": 34.5
+  },
+  {
+   "policy": "baseline",
+   "jobs": 7039,
+   "nodes": 150,
+   "nodes_admitted": 150,
+   "allocation_latency_s": {
+    "mean": 359.71024488111067,
+    "p50": 15.95794946201022,
+    "p95": 1588.6848145672952
+   },
+   "negotiation_latency_ms": {
+    "mean": 359710.2448811107,
+    "p95": 1588684.8145672951
+   },
+   "gpu_utilization": 0.7260063537477096,
+   "throughput_jobs_per_h": 1532.2271684262837,
+   "jct_mean_h": 1.0454283781261935,
+   "recovery": {
+    "jobs_killed": 51,
+    "jobs_recovered": 51,
+    "mean_recovery_s": 409.97495347751726
+   },
+   "security": {
+    "malicious_nodes": 8,
+    "attestation_rejected": 0,
+    "fraud_detected": 0,
+    "nodes_banned": 0,
+    "wrong_results_accepted": 103,
+    "adverts_verified": 0,
+    "adverts_rejected": 0
+   },
+   "cost": {
+    "paid_usd": 3988.647196666676,
+    "usd_per_correct_gpu_h": 0.6073255392520542,
+    "wasted_gpu_h": 21.53237266816483,
+    "verification_overhead_pct": 0.0
+   },
+   "completed": 7039,
+   "probes": 1308512,
+   "steals": 0,
+   "horizon_h": 3.35067808859767,
+   "crypto_ops": {
+    "sign": 0,
+    "verify": 0,
+    "hash": 199
+   },
+   "load": 2.5,
+   "seed": 1,
+   "compression": 245.42171611920764,
+   "wall_s": 4.1
+  },
+  {
+   "policy": "central",
+   "jobs": 7039,
+   "nodes": 150,
+   "nodes_admitted": 150,
+   "allocation_latency_s": {
+    "mean": 430.00734643760524,
+    "p50": 118.9342894289257,
+    "p95": 1911.3007164343292
+   },
+   "negotiation_latency_ms": {
+    "mean": 430007.3464376052,
+    "p95": 1911300.716434329
+   },
+   "gpu_utilization": 0.7413809827374939,
+   "throughput_jobs_per_h": 1485.967875261875,
+   "jct_mean_h": 1.0578781354225417,
+   "recovery": {
+    "jobs_killed": 60,
+    "jobs_recovered": 60,
+    "mean_recovery_s": 364.89487775754213
+   },
+   "security": {
+    "malicious_nodes": 8,
+    "attestation_rejected": 0,
+    "fraud_detected": 0,
+    "nodes_banned": 0,
+    "wrong_results_accepted": 97,
+    "adverts_verified": 0,
+    "adverts_rejected": 0
+   },
+   "cost": {
+    "paid_usd": 3988.6471966666745,
+    "usd_per_correct_gpu_h": 0.6087247197174956,
+    "wasted_gpu_h": 23.519284674848993,
+    "verification_overhead_pct": 0.0
+   },
+   "completed": 7039,
+   "probes": 0,
+   "steals": 0,
+   "horizon_h": 3.35067808859767,
+   "crypto_ops": {
+    "sign": 0,
+    "verify": 0,
+    "hash": 199
+   },
+   "load": 2.5,
+   "seed": 1,
+   "compression": 245.42171611920764,
+   "wall_s": 6.1
+  },
+  {
+   "policy": "protocol",
+   "jobs": 7039,
+   "nodes": 150,
+   "nodes_admitted": 148,
+   "allocation_latency_s": {
+    "mean": 164.7108103639546,
+    "p50": 7.833187901140263,
+    "p95": 696.241855661637
+   },
+   "negotiation_latency_ms": {
+    "mean": 244.78913970400063,
+    "p95": 691.1906530546783
+   },
+   "gpu_utilization": 0.7374799281196227,
+   "throughput_jobs_per_h": 1671.6019420248567,
+   "jct_mean_h": 0.9693507642609726,
+   "recovery": {
+    "jobs_killed": 64,
+    "jobs_recovered": 64,
+    "mean_recovery_s": 368.06003325868375
+   },
+   "security": {
+    "malicious_nodes": 8,
+    "attestation_rejected": 2,
+    "fraud_detected": 41,
+    "nodes_banned": 6,
+    "wrong_results_accepted": 20,
+    "adverts_verified": 14248,
+    "adverts_rejected": 0
+   },
+   "cost": {
+    "paid_usd": 3988.647196666675,
+    "usd_per_correct_gpu_h": 0.5969468020799666,
+    "wasted_gpu_h": 44.970812445298165,
+    "verification_overhead_pct": 3.709442407849045
+   },
+   "completed": 7039,
+   "probes": 0,
+   "steals": 3765,
+   "horizon_h": 3.35067808859767,
+   "ledger": {
+    "blocks": 71,
+    "receipts": 7080,
+    "verified": true,
+    "detail": "ok"
+   },
+   "crypto_ops": {
+    "sign": 35650,
+    "verify": 35650,
+    "hash": 1288555
+   },
+   "load": 2.5,
+   "seed": 1,
+   "compression": 245.42171611920764,
+   "wall_s": 34.0
+  },
+  {
+   "policy": "baseline",
+   "jobs": 7039,
+   "nodes": 150,
+   "nodes_admitted": 150,
+   "allocation_latency_s": {
+    "mean": 370.6974547831428,
+    "p50": 16.050137171574534,
+    "p95": 1547.3932885951672
+   },
+   "negotiation_latency_ms": {
+    "mean": 370697.4547831428,
+    "p95": 1547393.2885951672
+   },
+   "gpu_utilization": 0.7223328010069144,
+   "throughput_jobs_per_h": 1539.3898976904502,
+   "jct_mean_h": 1.0467422896359229,
+   "recovery": {
+    "jobs_killed": 44,
+    "jobs_recovered": 44,
+    "mean_recovery_s": 250.72744952778467
+   },
+   "security": {
+    "malicious_nodes": 8,
+    "attestation_rejected": 0,
+    "fraud_detected": 0,
+    "nodes_banned": 0,
+    "wrong_results_accepted": 258,
+    "adverts_verified": 0,
+    "adverts_rejected": 0
+   },
+   "cost": {
+    "paid_usd": 3988.647196666675,
+    "usd_per_correct_gpu_h": 0.6176607307272605,
+    "wasted_gpu_h": 24.285561472832175,
+    "verification_overhead_pct": 0.0
+   },
+   "completed": 7039,
+   "probes": 1342165,
+   "steals": 0,
+   "horizon_h": 3.35067808859767,
+   "crypto_ops": {
+    "sign": 0,
+    "verify": 0,
+    "hash": 199
+   },
+   "load": 2.5,
+   "seed": 2,
+   "compression": 245.42171611920764,
+   "wall_s": 4.3
+  },
+  {
+   "policy": "central",
+   "jobs": 7039,
+   "nodes": 150,
+   "nodes_admitted": 150,
+   "allocation_latency_s": {
+    "mean": 362.48656242765475,
+    "p50": 97.92143034232868,
+    "p95": 1488.8087932214157
+   },
+   "negotiation_latency_ms": {
+    "mean": 362486.56242765475,
+    "p95": 1488808.7932214157
+   },
+   "gpu_utilization": 0.7410504214955713,
+   "throughput_jobs_per_h": 1499.6964396848607,
+   "jct_mean_h": 1.0385160170421799,
+   "recovery": {
+    "jobs_killed": 23,
+    "jobs_recovered": 23,
+    "mean_recovery_s": 961.8704559863393
+   },
+   "security": {
+    "malicious_nodes": 8,
+    "attestation_rejected": 0,
+    "fraud_detected": 0,
+    "nodes_banned": 0,
+    "wrong_results_accepted": 231,
+    "adverts_verified": 0,
+    "adverts_rejected": 0
+   },
+   "cost": {
+    "paid_usd": 3988.647196666673,
+    "usd_per_correct_gpu_h": 0.6161824914277038,
+    "wasted_gpu_h": 19.888871572865057,
+    "verification_overhead_pct": 0.0
+   },
+   "completed": 7039,
+   "probes": 0,
+   "steals": 0,
+   "horizon_h": 3.35067808859767,
+   "crypto_ops": {
+    "sign": 0,
+    "verify": 0,
+    "hash": 199
+   },
+   "load": 2.5,
+   "seed": 2,
+   "compression": 245.42171611920764,
+   "wall_s": 5.4
+  },
+  {
+   "policy": "protocol",
+   "jobs": 7039,
+   "nodes": 150,
+   "nodes_admitted": 148,
+   "allocation_latency_s": {
+    "mean": 194.01187948391254,
+    "p50": 10.840813164500105,
+    "p95": 825.1091806955706
+   },
+   "negotiation_latency_ms": {
+    "mean": 253.5275240570698,
+    "p95": 691.1906530546783
+   },
+   "gpu_utilization": 0.730138802324571,
+   "throughput_jobs_per_h": 1671.0050479195095,
+   "jct_mean_h": 0.9884925093881989,
+   "recovery": {
+    "jobs_killed": 45,
+    "jobs_recovered": 45,
+    "mean_recovery_s": 187.61512894497085
+   },
+   "security": {
+    "malicious_nodes": 8,
+    "attestation_rejected": 2,
+    "fraud_detected": 71,
+    "nodes_banned": 6,
+    "wrong_results_accepted": 64,
+    "adverts_verified": 14297,
+    "adverts_rejected": 0
+   },
+   "cost": {
+    "paid_usd": 3988.6471966666736,
+    "usd_per_correct_gpu_h": 0.6015384465922329,
+    "wasted_gpu_h": 252.85747058795283,
+    "verification_overhead_pct": 4.068796856118942
+   },
+   "completed": 7039,
+   "probes": 0,
+   "steals": 3876,
+   "horizon_h": 3.35067808859767,
+   "ledger": {
+    "blocks": 72,
+    "receipts": 7110,
+    "verified": true,
+    "detail": "ok"
+   },
+   "crypto_ops": {
+    "sign": 35793,
+    "verify": 35793,
+    "hash": 1294343
+   },
+   "load": 2.5,
+   "seed": 2,
+   "compression": 245.42171611920764,
+   "wall_s": 34.9
+  },
+  {
+   "policy": "baseline",
+   "jobs": 7039,
+   "nodes": 150,
+   "nodes_admitted": 150,
+   "allocation_latency_s": {
+    "mean": 1713.6706867898802,
+    "p50": 255.03519120039164,
+    "p95": 6389.878607202297
+   },
+   "negotiation_latency_ms": {
+    "mean": 1713670.6867898803,
+    "p95": 6389878.607202297
+   },
+   "gpu_utilization": 0.7784630357075718,
+   "throughput_jobs_per_h": 2000.1921470184948,
+   "jct_mean_h": 1.4202148862234885,
+   "recovery": {
+    "jobs_killed": 60,
+    "jobs_recovered": 60,
+    "mean_recovery_s": 1296.057378543816
+   },
+   "security": {
+    "malicious_nodes": 8,
+    "attestation_rejected": 0,
+    "fraud_detected": 0,
+    "nodes_banned": 0,
+    "wrong_results_accepted": 223,
+    "adverts_verified": 0,
+    "adverts_rejected": 0
+   },
+   "cost": {
+    "paid_usd": 3988.6471966666722,
+    "usd_per_correct_gpu_h": 0.6251395848673293,
+    "wasted_gpu_h": 17.249099873702445,
+    "verification_overhead_pct": 0.0
+   },
+   "completed": 7039,
+   "probes": 6146943,
+   "steals": 0,
+   "horizon_h": 1.675339044298835,
+   "crypto_ops": {
+    "sign": 0,
+    "verify": 0,
+    "hash": 199
+   },
+   "load": 5.0,
+   "seed": 0,
+   "compression": 490.8434322384153,
+   "wall_s": 18.9
+  },
+  {
+   "policy": "central",
+   "jobs": 7039,
+   "nodes": 150,
+   "nodes_admitted": 150,
+   "allocation_latency_s": {
+    "mean": 2068.71144777462,
+    "p50": 1558.2352860082096,
+    "p95": 5854.540629160443
+   },
+   "negotiation_latency_ms": {
+    "mean": 2068711.44777462,
+    "p95": 5854540.629160443
+   },
+   "gpu_utilization": 0.79789584926659,
+   "throughput_jobs_per_h": 1856.937561735165,
+   "jct_mean_h": 1.5211740387430102,
+   "recovery": {
+    "jobs_killed": 76,
+    "jobs_recovered": 76,
+    "mean_recovery_s": 1030.2221139264368
+   },
+   "security": {
+    "malicious_nodes": 8,
+    "attestation_rejected": 0,
+    "fraud_detected": 0,
+    "nodes_banned": 0,
+    "wrong_results_accepted": 262,
+    "adverts_verified": 0,
+    "adverts_rejected": 0
+   },
+   "cost": {
+    "paid_usd": 3988.647196666674,
+    "usd_per_correct_gpu_h": 0.6182834447727221,
+    "wasted_gpu_h": 15.768062309551905,
+    "verification_overhead_pct": 0.0
+   },
+   "completed": 7039,
+   "probes": 0,
+   "steals": 0,
+   "horizon_h": 1.675339044298835,
+   "crypto_ops": {
+    "sign": 0,
+    "verify": 0,
+    "hash": 199
+   },
+   "load": 5.0,
+   "seed": 0,
+   "compression": 490.8434322384153,
+   "wall_s": 29.0
+  },
+  {
+   "policy": "protocol",
+   "jobs": 7039,
+   "nodes": 150,
+   "nodes_admitted": 147,
+   "allocation_latency_s": {
+    "mean": 639.3584577068522,
+    "p50": 78.94866843109548,
+    "p95": 3641.1314832530775
+   },
+   "negotiation_latency_ms": {
+    "mean": 305.96619939662475,
+    "p95": 714.3546618903092
+   },
+   "gpu_utilization": 0.7849712300837215,
+   "throughput_jobs_per_h": 2720.046438067228,
+   "jct_mean_h": 1.1155634138186388,
+   "recovery": {
+    "jobs_killed": 53,
+    "jobs_recovered": 53,
+    "mean_recovery_s": 1420.6857052280816
+   },
+   "security": {
+    "malicious_nodes": 8,
+    "attestation_rejected": 2,
+    "fraud_detected": 77,
+    "nodes_banned": 6,
+    "wrong_results_accepted": 58,
+    "adverts_verified": 14317,
+    "adverts_rejected": 0
+   },
+   "cost": {
+    "paid_usd": 3988.6471966666704,
+    "usd_per_correct_gpu_h": 0.6048148681344815,
+    "wasted_gpu_h": 89.93973313603391,
+    "verification_overhead_pct": 3.3297088390183607
+   },
+   "completed": 7039,
+   "probes": 0,
+   "steals": 4775,
+   "horizon_h": 1.675339044298835,
+   "ledger": {
+    "blocks": 72,
+    "receipts": 7116,
+    "verified": true,
+    "detail": "ok"
+   },
+   "crypto_ops": {
+    "sign": 35831,
+    "verify": 35831,
+    "hash": 1297033
+   },
+   "load": 5.0,
+   "seed": 0,
+   "compression": 490.8434322384153,
+   "wall_s": 38.0
+  }
+ ],
+ "summary": {
+  "2.5": {
+   "baseline": {
+    "util": 0.7252,
+    "alloc_mean": 364.7408,
+    "alloc_p50": 16.1454,
+    "alloc_p95": 1569.5719,
+    "negotiation_ms": 364740.8215,
+    "thr_jobs_h": 1533.9184,
+    "jct_h": 1.0467,
+    "jobs_killed": 48,
+    "recovery_s": 283.9728,
+    "wrong_accepted": 182.3333,
+    "fraud_detected": 0,
+    "usd_per_correct_gpu_h": 0.6143,
+    "wasted_gpu_h": 21.1225,
+    "verify_overhead_pct": 0.0,
+    "n_seeds": 3
+   },
+   "central": {
+    "util": 0.7417,
+    "alloc_mean": 402.8396,
+    "alloc_p50": 115.8476,
+    "alloc_p95": 1731.7419,
+    "negotiation_ms": 402839.6136,
+    "thr_jobs_h": 1494.6228,
+    "jct_h": 1.0483,
+    "jobs_killed": 51,
+    "recovery_s": 501.3197,
+    "wrong_accepted": 190.3333,
+    "fraud_detected": 0,
+    "usd_per_correct_gpu_h": 0.612,
+    "wasted_gpu_h": 21.286,
+    "verify_overhead_pct": 0.0,
+    "n_seeds": 3
+   },
+   "protocol": {
+    "util": 0.7326,
+    "alloc_mean": 184.461,
+    "alloc_p50": 9.7157,
+    "alloc_p95": 794.4832,
+    "negotiation_ms": 250.4122,
+    "thr_jobs_h": 1673.2931,
+    "jct_h": 0.9804,
+    "jobs_killed": 59.3333,
+    "recovery_s": 273.2162,
+    "wrong_accepted": 43,
+    "fraud_detected": 57,
+    "usd_per_correct_gpu_h": 0.5998,
+    "wasted_gpu_h": 120.8951,
+    "verify_overhead_pct": 3.9221,
+    "n_seeds": 3
+   },
+   "protocol_vs_baseline": {
+    "alloc_latency_mean_reduction_pct": 49.4,
+    "alloc_latency_p95_reduction_pct": 49.4,
+    "negotiation_latency_reduction_pct": 99.9,
+    "utilization_change_pct": 1.0,
+    "utilization_change_pp": 0.7,
+    "throughput_change_pct": 9.1,
+    "jct_reduction_pct": 6.3,
+    "recovery_time_reduction_pct": 3.8
+   }
+  },
+  "5.0": {
+   "baseline": {
+    "util": 0.7785,
+    "alloc_mean": 1713.6707,
+    "alloc_p50": 255.0352,
+    "alloc_p95": 6389.8786,
+    "negotiation_ms": 1713670.6868,
+    "thr_jobs_h": 2000.1921,
+    "jct_h": 1.4202,
+    "jobs_killed": 60,
+    "recovery_s": 1296.0574,
+    "wrong_accepted": 223,
+    "fraud_detected": 0,
+    "usd_per_correct_gpu_h": 0.6251,
+    "wasted_gpu_h": 17.2491,
+    "verify_overhead_pct": 0.0,
+    "n_seeds": 1
+   },
+   "central": {
+    "util": 0.7979,
+    "alloc_mean": 2068.7114,
+    "alloc_p50": 1558.2353,
+    "alloc_p95": 5854.5406,
+    "negotiation_ms": 2068711.4478,
+    "thr_jobs_h": 1856.9376,
+    "jct_h": 1.5212,
+    "jobs_killed": 76,
+    "recovery_s": 1030.2221,
+    "wrong_accepted": 262,
+    "fraud_detected": 0,
+    "usd_per_correct_gpu_h": 0.6183,
+    "wasted_gpu_h": 15.7681,
+    "verify_overhead_pct": 0.0,
+    "n_seeds": 1
+   },
+   "protocol": {
+    "util": 0.785,
+    "alloc_mean": 639.3585,
+    "alloc_p50": 78.9487,
+    "alloc_p95": 3641.1315,
+    "negotiation_ms": 305.9662,
+    "thr_jobs_h": 2720.0464,
+    "jct_h": 1.1156,
+    "jobs_killed": 53,
+    "recovery_s": 1420.6857,
+    "wrong_accepted": 58,
+    "fraud_detected": 77,
+    "usd_per_correct_gpu_h": 0.6048,
+    "wasted_gpu_h": 89.9397,
+    "verify_overhead_pct": 3.3297,
+    "n_seeds": 1
+   },
+   "protocol_vs_baseline": {
+    "alloc_latency_mean_reduction_pct": 62.7,
+    "alloc_latency_p95_reduction_pct": 43.0,
+    "negotiation_latency_reduction_pct": 100.0,
+    "utilization_change_pct": 0.8,
+    "utilization_change_pp": 0.7,
+    "throughput_change_pct": 36.0,
+    "jct_reduction_pct": 21.4,
+    "recovery_time_reduction_pct": -9.6
+   }
+  }
+ },
+ "protocol_security": [
+  {
+   "load": 2.5,
+   "seed": 0,
+   "malicious_nodes": 8,
+   "attestation_rejected": 2,
+   "fraud_detected": 59,
+   "nodes_banned": 6,
+   "wrong_results_accepted": 45,
+   "adverts_verified": 14297,
+   "adverts_rejected": 0,
+   "ledger": {
+    "blocks": 71,
+    "receipts": 7098,
+    "verified": true,
+    "detail": "ok"
+   },
+   "crypto_ops": {
+    "sign": 35757,
+    "verify": 35757,
+    "hash": 1293013
+   }
+  },
+  {
+   "load": 2.5,
+   "seed": 1,
+   "malicious_nodes": 8,
+   "attestation_rejected": 2,
+   "fraud_detected": 41,
+   "nodes_banned": 6,
+   "wrong_results_accepted": 20,
+   "adverts_verified": 14248,
+   "adverts_rejected": 0,
+   "ledger": {
+    "blocks": 71,
+    "receipts": 7080,
+    "verified": true,
+    "detail": "ok"
+   },
+   "crypto_ops": {
+    "sign": 35650,
+    "verify": 35650,
+    "hash": 1288555
+   }
+  },
+  {
+   "load": 2.5,
+   "seed": 2,
+   "malicious_nodes": 8,
+   "attestation_rejected": 2,
+   "fraud_detected": 71,
+   "nodes_banned": 6,
+   "wrong_results_accepted": 64,
+   "adverts_verified": 14297,
+   "adverts_rejected": 0,
+   "ledger": {
+    "blocks": 72,
+    "receipts": 7110,
+    "verified": true,
+    "detail": "ok"
+   },
+   "crypto_ops": {
+    "sign": 35793,
+    "verify": 35793,
+    "hash": 1294343
+   }
+  },
+  {
+   "load": 5.0,
+   "seed": 0,
+   "malicious_nodes": 8,
+   "attestation_rejected": 2,
+   "fraud_detected": 77,
+   "nodes_banned": 6,
+   "wrong_results_accepted": 58,
+   "adverts_verified": 14317,
+   "adverts_rejected": 0,
+   "ledger": {
+    "blocks": 72,
+    "receipts": 7116,
+    "verified": true,
+    "detail": "ok"
+   },
+   "crypto_ops": {
+    "sign": 35831,
+    "verify": 35831,
+    "hash": 1297033
+   }
+  }
+ ]
+}
